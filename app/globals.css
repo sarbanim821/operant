@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;1,400;1,700&family=Josefin+Sans:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Josefin Sans', sans-serif;
+  background-color: #FFF2E6;
+  color: #003333;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display SC', serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFE0C7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #26BDBE;
+  border-radius: 3px;
+}
