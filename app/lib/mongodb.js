@@ -7,7 +7,7 @@ global.mongoose = cached;
 
 export async function dbConnect() {
   if (!MONGODB_URI) {
-    throw new Error('Please add your Mongo URI to .env.local');
+    throw new Error('Please add your Mongo URI to environment variables');
   }
   if (cached.conn) return cached.conn;
   cached.promise = mongoose.connect(MONGODB_URI);
